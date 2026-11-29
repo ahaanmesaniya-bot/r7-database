@@ -154,7 +154,17 @@
   "privacyUrl": "",
   "termsUrl": "",
   "aboutUrl": "",
-  "themes": [],
+  "themes": [
+    {
+      "id": "th_1795918391987",
+      "name": "007",
+      "primary": "#122030",
+      "bg": "#03a9f4",
+      "card": "#166534",
+      "text": "#e84393",
+      "url": ""
+    }
+  ],
   "robot": {
     "situations": [
       "start",
