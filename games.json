@@ -1,26 +1,26 @@
 {
   "hero": {
     "title": "EXPLORE,\nPLAY, WIN!",
-    "gradient": "https://files.catbox.moe/dnhjz2.png"
+    "gradient": "https://r7-database.pages.dev/images/m-mx17xdab-18.png"
   },
   "privacy_policy": "Welcome to R7 Game Zone. We respect your privacy and do not collect any personal data.",
   "items": [
     {
       "id": "item_1790566314845",
       "title": "math master",
-      "logo": "https://files.catbox.moe/65tgmb.png",
+      "logo": "https://r7-database.pages.dev/images/m-mx17x74a-0.png",
       "type": "Puzzle",
       "url": "https://ahaanmesaniya-bot.github.io/r7-database/games/math-master.html",
       "openDirect": false,
-      "hero": "https://res.cloudinary.com/so9phvfy/image/upload/v1791291385/1000052739.png",
+      "hero": "https://r7-database.pages.dev/images/m-mx17x7vr-1.png",
       "hidden": false,
       "featured": true
     },
     {
       "id": "item_1791290666178",
       "title": "Nutbolt puzzle",
-      "logo": "https://res.cloudinary.com/so9phvfy/image/upload/v1791290518/1000052702.jpg",
-      "hero": "https://res.cloudinary.com/so9phvfy/image/upload/v1791290413/1000052735.png",
+      "logo": "https://r7-database.pages.dev/images/m-mx17x87h-2.jpg",
+      "hero": "https://r7-database.pages.dev/images/m-mx17x8nh-3.png",
       "featured": true,
       "type": "Puzzle",
       "url": "https://ahaanmesaniya-bot.github.io/r7-database/games/nutbolt-puzzle-muwo6yk7.html",
@@ -29,8 +29,8 @@
     {
       "id": "item_1791352145284",
       "title": "Mini Block World",
-      "logo": "https://res.cloudinary.com/so9phvfy/image/upload/v1791291986/1000052742.png",
-      "hero": "https://res.cloudinary.com/so9phvfy/image/upload/v1791291884/1000052741.png",
+      "logo": "https://r7-database.pages.dev/images/m-mx17x8ss-4.png",
+      "hero": "https://r7-database.pages.dev/images/m-mx17x90k-5.png",
       "featured": true,
       "type": "Block build",
       "url": "https://ahaanmesaniya-bot.github.io/r7-database/games/mini-block-world-muxot3z5.html",
@@ -43,8 +43,8 @@
     {
       "id": "item_1791429804718",
       "title": "Arrow puzzle",
-      "logo": "https://res.cloudinary.com/so9phvfy/image/upload/v1791429690/1000052836.jpg",
-      "hero": "https://res.cloudinary.com/so9phvfy/image/upload/v1791429627/1000052853.png",
+      "logo": "https://r7-database.pages.dev/images/m-mx17x9bu-6.jpg",
+      "hero": "https://r7-database.pages.dev/images/m-mx17x9qm-7.png",
       "featured": true,
       "type": "Puzzle",
       "url": "https://ahaanmesaniya-bot.github.io/r7-database/games/arrow-puzzle-muyz1shg.html",
@@ -53,7 +53,7 @@
     {
       "id": "item_1792333977342",
       "title": "Hill adventure",
-      "logo": "https://res.cloudinary.com/so9phvfy/image/upload/v1791355100/1000052759.png",
+      "logo": "https://r7-database.pages.dev/images/m-mx17x9yd-8.png",
       "hero": "",
       "featured": false,
       "type": "Car",
@@ -67,8 +67,8 @@
     {
       "id": "item_1795010564066",
       "title": "My perfect soap",
-      "logo": "https://res.cloudinary.com/so9phvfy/image/upload/v1795010493/r7-mwm6wfxl.webp",
-      "hero": "https://res.cloudinary.com/so9phvfy/image/upload/v1795010500/r7-mwm6wkas.webp",
+      "logo": "https://r7-database.pages.dev/images/m-mx17xa1q-9.webp",
+      "hero": "https://r7-database.pages.dev/images/m-mx17xa5p-10.webp",
       "featured": true,
       "type": "Simulator",
       "url": "https://ahaanmesaniya-bot.github.io/r7-database/games/my-perfect-soap-mwm6wovx.html",
@@ -88,8 +88,8 @@
     {
       "id": "item_1795235863539",
       "title": "Water Sort",
-      "logo": "https://res.cloudinary.com/so9phvfy/image/upload/v1795235807/r7-mwpx1pgu.webp",
-      "hero": "https://res.cloudinary.com/so9phvfy/image/upload/v1795235817/r7-mwpx1xci.webp",
+      "logo": "https://r7-database.pages.dev/images/m-mx17xa8k-11.webp",
+      "hero": "https://r7-database.pages.dev/images/m-mx17xabf-12.webp",
       "featured": true,
       "type": "Puzzle",
       "url": "https://ahaanmesaniya-bot.github.io/r7-database/games/water-sort-mwpx22zx.html",
@@ -108,7 +108,7 @@
     {
       "id": "item_1795354477717",
       "title": "Aegg match",
-      "logo": "https://res.cloudinary.com/so9phvfy/image/upload/v1795354348/r7-mwrvmg5a.webp",
+      "logo": "https://r7-database.pages.dev/images/m-mx17xaea-13.webp",
       "hero": "",
       "featured": false,
       "type": "Puzzle",
@@ -133,22 +133,22 @@
     {
       "id": "cat_1790935693352",
       "name": "Puzzle",
-      "icon": "https://res.cloudinary.com/so9phvfy/image/upload/v1790935011/1000052442.png"
+      "icon": "https://r7-database.pages.dev/images/m-mx17xai0-14.png"
     },
     {
       "id": "cat_1791353640538",
       "name": "Block build",
-      "icon": "https://res.cloudinary.com/so9phvfy/image/upload/v1791353600/1000052753.png"
+      "icon": "https://r7-database.pages.dev/images/m-mx17xank-15.png"
     },
     {
       "id": "cat_1795160745976",
       "name": "Simulator",
-      "icon": "https://res.cloudinary.com/so9phvfy/image/upload/v1795160741/r7-mwoocru7.webp"
+      "icon": "https://r7-database.pages.dev/images/m-mx17xaqd-16.webp"
     },
     {
       "id": "cat_1795161508538",
       "name": "Car",
-      "icon": "https://res.cloudinary.com/so9phvfy/image/upload/v1795161505/r7-mwoot5gi.webp"
+      "icon": "https://r7-database.pages.dev/images/m-mx17xasp-17.webp"
     }
   ],
   "privacyUrl": "",
