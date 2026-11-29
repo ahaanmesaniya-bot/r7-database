@@ -154,24 +154,7 @@
   "privacyUrl": "",
   "termsUrl": "",
   "aboutUrl": "",
-  "themes": [
-    {
-      "id": "th_1795925263984",
-      "name": "Djd",
-      "primary": "#03a9f4",
-      "bg": "#060d13",
-      "card": "#122030",
-      "text": "#eef8ff",
-      "url": "",
-      "light": {
-        "primary": "#060d13",
-        "bg": "#060d13",
-        "card": "#C48DF2",
-        "text": "#ffffff",
-        "url": "https://res.cloudinary.com/so9phvfy/image/upload/v1795925225/1000072872.jpg"
-      }
-    }
-  ],
+  "themes": [],
   "robot": {
     "situations": [
       "start",
@@ -183,5 +166,5 @@
     ],
     "reactions": []
   },
-  "activeThemeId": "th_1795925263984"
+  "activeThemeId": ""
 }
