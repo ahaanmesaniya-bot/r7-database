@@ -170,6 +170,22 @@
         "text": "#08283a",
         "url": ""
       }
+    },
+    {
+      "id": "th_1795925263984",
+      "name": "Djd",
+      "primary": "#03a9f4",
+      "bg": "#060d13",
+      "card": "#122030",
+      "text": "#eef8ff",
+      "url": "",
+      "light": {
+        "primary": "#03a9f4",
+        "bg": "#f0f9fe",
+        "card": "#ffffff",
+        "text": "#08283a",
+        "url": "https://res.cloudinary.com/so9phvfy/image/upload/v1795925225/1000072872.jpg"
+      }
     }
   ],
   "robot": {
