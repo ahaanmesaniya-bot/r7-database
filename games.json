@@ -154,17 +154,7 @@
   "privacyUrl": "",
   "termsUrl": "",
   "aboutUrl": "",
-  "themes": [
-    {
-      "id": "th_1795918581990",
-      "name": "700",
-      "primary": "#eef8ff",
-      "bg": "#ff7a00",
-      "card": "#122030",
-      "text": "#122030",
-      "url": ""
-    }
-  ],
+  "themes": [],
   "robot": {
     "situations": [
       "start",
@@ -176,5 +166,5 @@
     ],
     "reactions": []
   },
-  "activeThemeId": "th_1795918581990"
+  "activeThemeId": ""
 }
