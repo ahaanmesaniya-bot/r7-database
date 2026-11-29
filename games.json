@@ -156,22 +156,6 @@
   "aboutUrl": "",
   "themes": [
     {
-      "id": "th_1795919086838",
-      "name": "00",
-      "primary": "#f1c40f",
-      "bg": "#636e72",
-      "card": "#636e72",
-      "text": "#060d13",
-      "url": "",
-      "light": {
-        "primary": "#122030",
-        "bg": "#03a9f4",
-        "card": "#03a9f4",
-        "text": "#08283a",
-        "url": ""
-      }
-    },
-    {
       "id": "th_1795925263984",
       "name": "Djd",
       "primary": "#03a9f4",
